@@ -1,4 +1,4 @@
-เลือกใช้ git เป็น Source Code Control  
+ในส่วนนี้เลือกใช้ git เป็น Source Code depository หรือ Source Code Control
 
   ขั้นตอนการติดตั้ง  
 1.เข้ามาที่ website https://git-scm.com/ แล้วกดไปที่ download
