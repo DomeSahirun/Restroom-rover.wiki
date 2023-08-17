@@ -26,7 +26,7 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/d8b9b813-61c8-4cc3-b47b-f0b03ea5de4d)
 12.ต่อไปเป็นการสร้าง repository บน github ให้มาที่เว็บไซต์ https://github.com/  
 กด New สีเขียวด้านซ้าย  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/ec0b8b96-a862-4589-8140-a00a2df4633e)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/4232460b-cf4b-4c84-849a-ab9c57a2b651)
 
 
 
