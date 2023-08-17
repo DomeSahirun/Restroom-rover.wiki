@@ -1,6 +1,6 @@
 ในส่วนนี้เลือกใช้ MongoDB เป็น Cloud for App Deployment
 
-**ขั้นตอนการสมัคร  **  
+**ขั้นตอนการสมัคร**  
 1.เข้ามาที่ website https://www.mongodb.com แล้วกด start free  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/f4df60ec-4955-4f8d-9046-d808bdefdf03)  
 2.กรอกข้อมูลลงไปในช่องต่างๆ โดยในที่นี้เลือกที่จะเชื่อมกับ Gmail  
