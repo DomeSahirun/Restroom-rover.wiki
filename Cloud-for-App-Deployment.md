@@ -8,7 +8,7 @@
 3.เลือก gmail ที่่เราต้องการใช้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/67071075-e34d-4f95-8ce5-c229649f2d74)  
 4.กด accept และ submit  
-**วิธีการติดตั้ง  **  
+**วิธีการติดตั้ง**  
 1.เข้ามาที่ website https://www.mongodb.com/products/compass แล้วกด Download now  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/1b5aef94-42b1-475a-90c8-b21aad755712)  
 2.เลือกไปที่  MongoDB Community Edition จากนั้นตั้งค่าตามระบบปฏิบัติการที่เราใช้จากนั้นกด Download   
