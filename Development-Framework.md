@@ -24,15 +24,15 @@ Next รัวๆ
 ทำการเปิดหน้า terminal ตามนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/fbb2de2a-0e63-46bb-b0ae-32ffeec95283)  
 หลังจากนั้นให้ก้อปโค้ดนี้ไปใส่ในหน้า terminal ที่ละบรรทัด   
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56733fa8-67c2-4451-903a-e7fca4389cbe)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56733fa8-67c2-4451-903a-e7fca4389cbe)    
 โดยสามารถเปลื่ยนชื่อจาก my-app เป็นอย่างอื่นตามที่เราต้องการได้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56df97bd-e97e-4f43-9630-73c8a0f45183)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56df97bd-e97e-4f43-9630-73c8a0f45183)    
 เสร็จแล้วรอโหลดจะเป็นแบบนี้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/b7aa4c85-4ee2-4b71-a739-b2cd5942101b)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/b7aa4c85-4ee2-4b71-a739-b2cd5942101b)  
 จากนั้นพิม cd ตามด้วยชื่อที่เราตั้ง  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c037fa22-4127-4b5b-9c9f-41e961b05b9b)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c037fa22-4127-4b5b-9c9f-41e961b05b9b)    
 หลังจากนั้นลองพิม npm start  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/89f81e3d-dc39-4aac-bea3-2722144024cd)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/89f81e3d-dc39-4aac-bea3-2722144024cd)    
 เสร็จเรียบร้อยยย  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/77298144-e75c-43e5-b70e-c1cb9739bed4)
 
