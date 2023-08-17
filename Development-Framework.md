@@ -30,9 +30,9 @@ Next รัวๆ
 เสร็จแล้วรอโหลดจะเป็นแบบนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/b7aa4c85-4ee2-4b71-a739-b2cd5942101b)
 จากนั้นพิม cd ตามด้วยชื่อที่เราตั้ง  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c037fa22-4127-4b5b-9c9f-41e961b05b9b)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c037fa22-4127-4b5b-9c9f-41e961b05b9b)  
 หลังจากนั้นลองพิม npm start  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/89f81e3d-dc39-4aac-bea3-2722144024cd)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/89f81e3d-dc39-4aac-bea3-2722144024cd)  
 เสร็จเรียบร้อยยย  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/77298144-e75c-43e5-b70e-c1cb9739bed4)
 
