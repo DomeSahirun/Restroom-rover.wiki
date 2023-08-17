@@ -1,4 +1,4 @@
-ในด้าน Development Framework เราเลือกใช้เป็น React JS  
+ในด้าน Development Framework เราเลือกใช้เป็น React JS และ Node.js 
 ทำการเสิชใน Google ว่า React  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/1658e673-6cd8-4de8-aeb0-f3b480b9937a)  
 แล้วกด Start a New React Project จะขึ้นหน้านี้แล้วกดโหลด Node.js  
@@ -16,11 +16,28 @@ Next รัวๆ
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/a9e4feb5-8f6b-4618-8283-4a7f9ef64e68)  
 เสร็จแล้วเย้ๆ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/d4b78eab-cc4b-4235-ae5e-dfe389228df7)  
-ต่อไปให้เสิชหาที่อยู่ของไฟล์ตามนี้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/8644b7ef-11ec-4276-b31b-e2f6e30678be)  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/9f95095a-45e1-4d01-9abd-649f4b8ec166)  
-ทำการ Copy Path  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/8f787e5c-9690-4d20-96b6-bf3dc727190d)
+หลังจากนั้นทำการดาวน์โหลด VS code สามารถดูวิธีการดาวน์โหลดแต่ setup ได้ที่หน้า Software Tools and Library  
+ให้ทำการสร้าง folder ใหม่และทำการเปิด VS code และ เปิด folder นั้นขึ้นมา  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/439212e9-e8bf-44b7-a0ff-7320b9d982cf)
+เลือกไฟล์ที่เราสร้างไว้  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/0a10e1e7-cd6d-4359-bbbc-f2521ec1a5e6)
+ทำการเปิดหน้า terminal ตามนี้  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/fbb2de2a-0e63-46bb-b0ae-32ffeec95283)  
+หลังจากนั้นให้ก้อปโค้ดนี้ไปใส่ในหน้า terminal ที่ละบรรทัด   
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56733fa8-67c2-4451-903a-e7fca4389cbe)  
+โดยสามารถเปลื่ยนชื่อจาก my-app เป็นอย่างอื่นตามที่เราต้องการได้  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56df97bd-e97e-4f43-9630-73c8a0f45183)  
+เสร็จแล้วรอโหลดจะเป็นแบบนี้  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/b7aa4c85-4ee2-4b71-a739-b2cd5942101b)
+จากนั้นพิม cd ตามด้วยชื่อที่เราตั้ง  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c037fa22-4127-4b5b-9c9f-41e961b05b9b)
+หลังจากนั้นลองพิม npm start  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/89f81e3d-dc39-4aac-bea3-2722144024cd)
+เสร็จเรียบร้อยยย  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/77298144-e75c-43e5-b70e-c1cb9739bed4)
+
+
+
 
 
 
