@@ -43,7 +43,7 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/06987d88-4667-4a67-b738-3eef6c60155d)  
 19.ทำการทดลองว่ามันเชื่อมบน repository บน Github ของเรารึยังโดยการ สร้างไฟล์ขึ้นมา  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8b0c1fff-bab8-4b97-b5c3-d31471b78b64)  
-20.และทำการ save file ที่สร้างขึ้นมา
+20.และทำการ save file ที่สร้างขึ้นมา  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8650a5a2-fb79-4265-a4b1-1bcbb2aefe33)  
 21.ไปที่ Source control ด้านใส่เพื่ออัพขึ้น repository บน Github 
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8350d1b4-26b9-40d7-b78d-a282c38020a9)  
