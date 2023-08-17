@@ -19,7 +19,7 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/eaa4e463-933e-4628-90b0-43adad85d7c2)  
 เท่านี้ก็พร้อมใช้งานแล้วคับ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/32b7dee9-df5e-43fe-bf51-a393327d6552)
-**ขั้นตอนการตั้งค่า**
+**ขั้นตอนการตั้งค่า**  
 ต่อไปทำการโหลด Library ที่เราจะใช้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/51096266-5063-42c6-b4a4-4e807972e430)  
 คลิกตรงนี้
