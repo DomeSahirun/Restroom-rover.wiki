@@ -26,7 +26,45 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/d8b9b813-61c8-4cc3-b47b-f0b03ea5de4d)
 12.ต่อไปเป็นการสร้าง repository บน github ให้มาที่เว็บไซต์ https://github.com/  
 กด New สีเขียวด้านซ้าย  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/4232460b-cf4b-4c84-849a-ab9c57a2b651)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/4232460b-cf4b-4c84-849a-ab9c57a2b651)  
+13.ทำการตั้งชื่อ repository และเลือกได้ว่าจะเป็น public หรือ private กดติ้ก Initialize this repository with เพื่อให้ใน repository มีไฟล์ 
+แล้วกด create repository เพื่อเป็นการสร้าง  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/df3b3a7c-ddce-4d62-9295-88ca36a7cd8c)  
+14.เมื่อเราสร้าง repository ต้องทำการโคลน repository ไปที่ Visual studio code 
+เปิด Visual studio code ขึ้นมาแล้วกดที่ Clone Git Repository
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/ca468342-1fcf-4fd7-bae8-f19834f1b12d)
+15.เลือก Clone from Github ด้านบน  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/94d8121d-4ad3-4bd0-adb6-8f0423fc6d7c)  
+16.นำลิ้ง repository บน Github ของเราไปใส่ด้านบนรูปก่อนหน้า โดยที่ไปที่หน้า repository แล้วกดที่คำว่าโค๊ดกรอบสีเขียว และ ก็อปปี้ลิ้ง repository ของเรามา  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/477acf66-3550-427f-9bc8-734c937b41ac)  
+17.เลือก โฟลเดอร์เพื่อที่จะเก็บไฟล์ code ของเราแล้วกดเลือกโฟลเดอร์  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/29740570-758d-4f00-ae9a-d8830d027db4)  
+18.กด open  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/06987d88-4667-4a67-b738-3eef6c60155d)  
+19.ทำการทดลองว่ามันเชื่อมบน repository บน Github ของเรารึยังโดยการ สร้างไฟล์ขึ้นมา  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8b0c1fff-bab8-4b97-b5c3-d31471b78b64)  
+20.และทำการ save file ที่สร้างขึ้นมา
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8650a5a2-fb79-4265-a4b1-1bcbb2aefe33)  
+21.ไปที่ Source control ด้านใส่เพื่ออัพขึ้น repository บน Github 
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8350d1b4-26b9-40d7-b78d-a282c38020a9)  
+22.ใส่ message เพื่อบอกว่าล่าสุดเราแก้อะไรไว้แล้วกด Commit แล้วกด Yes
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/b91c0f4f-e233-4717-a44c-b791eb01007d)
+23.กด Sync Change แล้วกด Ok เพื่อเป็นการ upload ขึ้น repository บน Github  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/91debf0a-85b1-45a3-baa1-b972c26b3d1c)  
+24.มาเช็คที่หน้า repository บน Github จะพบว่าไฟล์ได้ upload ขึ้นมาแล้วมี message ที่เราเขียนไว้  
+เท่านี้เราก็จะสามารถใช้ Git ได้แล้ว  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/55145302-28ff-4b59-bde1-d173cd7717af)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
