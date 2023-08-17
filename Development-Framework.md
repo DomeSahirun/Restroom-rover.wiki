@@ -1,5 +1,6 @@
 ในด้าน Development Framework เราเลือกใช้เป็น React JS และ Node.js 
 ทำการเสิชใน Google ว่า React  
+**ขั้นตอนการติดตั้ง**  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/1658e673-6cd8-4de8-aeb0-f3b480b9937a)  
 แล้วกด Start a New React Project จะขึ้นหน้านี้แล้วกดโหลด Node.js  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/292638f0-6f3c-4c17-b0e7-88b5fcd475e3)  
