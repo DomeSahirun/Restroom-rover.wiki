@@ -17,7 +17,7 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/a9e4feb5-8f6b-4618-8283-4a7f9ef64e68)  
 7.เสร็จแล้วเย้ๆ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/d4b78eab-cc4b-4235-ae5e-dfe389228df7)  
-**ขั้นตอนการติดตั้ง**  
+**ขั้นตอนการตั้งค่า**  
 1.หลังจากนั้นทำการดาวน์โหลด VS code สามารถดูวิธีการดาวน์โหลดแต่ setup ได้ที่หน้า Software Tools and Library  
 ให้ทำการสร้าง folder ใหม่และทำการเปิด VS code และ เปิด folder นั้นขึ้นมา  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/439212e9-e8bf-44b7-a0ff-7320b9d982cf)
