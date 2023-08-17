@@ -1,25 +1,25 @@
 พวกเราเลือกใช้ Software Tools เป็น VS code  
-**ขั้นตอนการdownload **  
-ทำการ download ในเว็บ [vscode](https://code.visualstudio.com/download)
+**ขั้นตอนการdownload**  
+1.ทำการ download ในเว็บ [vscode](https://code.visualstudio.com/download)
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/02f8d4fe-f4be-4683-8dc5-0edd8454c9db)  
-หลังจากนั้นทำการเปิดไฟล์ที่ได้ดาวโหลดมาจะขึ้นหน้าต่างแบบนี้  
+2.หลังจากนั้นทำการเปิดไฟล์ที่ได้ดาวโหลดมาจะขึ้นหน้าต่างแบบนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/b3b08506-3500-4eef-a2ec-11f7bac8d8ce)  
-เลือก ◉ I accept the agreement และคลิก Next  
+3.เลือก ◉ I accept the agreement และคลิก Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/431ed20f-8182-4b03-9686-f100f86550eb)  
-กด Next  
+4.กด Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/8ca5b113-78b4-4e6a-b086-96d27fc9c7be)  
-กด Next  
+5.กด Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/289dce58-6281-48a0-b5cc-3d3000643953)  
-เลือกตามนี้  
+6.เลือกตามนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/84ce53f9-6702-4cb6-a9fc-f86a9aeca482)
-คลิก Install  
+7.คลิก Install  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/f9b08b7b-d48f-4de6-adfd-f8ffdd825707)
-เสร็จแล้วเย้    
+8.เสร็จแล้วเย้    
 เปิดแอปขึ้นมาเป็นแบบนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/eaa4e463-933e-4628-90b0-43adad85d7c2)  
 เท่านี้ก็พร้อมใช้งานแล้วคับ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/32b7dee9-df5e-43fe-bf51-a393327d6552)
-
+**ขั้นตอนการตั้งค่า**
 ต่อไปทำการโหลด Library ที่เราจะใช้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/51096266-5063-42c6-b4a4-4e807972e430)  
 คลิกตรงนี้
