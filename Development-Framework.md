@@ -3,19 +3,20 @@
 **ขั้นตอนการติดตั้ง**  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/1658e673-6cd8-4de8-aeb0-f3b480b9937a)  
 1.แล้วกด Start a New React Project จะขึ้นหน้านี้แล้วกดโหลด Node.js  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/292638f0-6f3c-4c17-b0e7-88b5fcd475e3)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/b12a28a9-e42e-431e-8cd1-234db5aec4be)  
 2.กดตามนี้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/155e8903-a90b-45e5-8343-63925993b6cd)  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/5824d667-3542-43af-b504-550c17c96398)  
-3.ติ้ก accept แล้ว Next  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/c75cdf9b-3fd8-4e70-9273-e85062efa893)  
-4.เลือก Drive ที่จะลงแล้วกด Next  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/9f51964c-fc35-4b93-ad2c-e769c80c56c2) 
+3.เปิดไฟล์ที่ download ขึ้นมาแล้วกด Next
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/353c7f5a-cb58-434f-ba6e-7baa22295d3d)  
+4.ติ้ก accept แล้ว Next  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8b321aa0-4993-4591-b94a-44f07b0ed255)  
+5.เลือก Drive ที่จะลงแล้วกด Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/8b863dcd-1245-4ae6-8e7b-13ceab13aafd)  
-5.Next รัวๆ  
+6.Next รัวๆ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/5c257d2c-2a3b-4d6b-ba6d-b7ce761153d1)  
-6.กด Install  
+7.กด Install  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/a9e4feb5-8f6b-4618-8283-4a7f9ef64e68)  
-7.เสร็จแล้วเย้ๆ  
+8.เสร็จแล้วเย้ๆ  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/d4b78eab-cc4b-4235-ae5e-dfe389228df7)  
 **ขั้นตอนการตั้งค่า**  
 1.หลังจากนั้นทำการดาวน์โหลด VS code สามารถดูวิธีการดาวน์โหลดแต่ setup ได้ที่หน้า Software Tools and Library  
