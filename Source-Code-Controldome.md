@@ -21,7 +21,7 @@
 4.ต่อไปโหลด library เป็น Reactม มี 2 Extension โดยพิมพ์ไปในช่องค้นหาแล้วกด Install ดังรูป  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/94bec6c3-dfdf-4fa7-b098-44f08584b4f7)  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/62ad6525-5914-44d6-aa48-be61b0069bac)  
-เท่านี้ก็จะเสร็จสิ้นในการดาวโหลดและตั้งค่าแล้วพร้อมใช้งาน
+เท่านี้ก็จะเสร็จสิ้นในการดาวน์โหลดและตั้งค่าแล้วพร้อมใช้งาน
 
 
 
