@@ -21,11 +21,11 @@
 **ขั้นตอนการตั้งค่า**  
 1.หลังจากนั้นทำการดาวน์โหลด VS code สามารถดูวิธีการดาวน์โหลดแต่ setup ได้ที่หน้า Software Tools and Library  
 ให้ทำการสร้าง folder ใหม่และทำการเปิด VS code และ เปิด folder นั้นขึ้นมา  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/439212e9-e8bf-44b7-a0ff-7320b9d982cf)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/a150bbb8-4d0a-4425-9d94-2e5d8c0fb352)  
 2.เลือกไฟล์ที่เราสร้างไว้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/0a10e1e7-cd6d-4359-bbbc-f2521ec1a5e6)
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/0a10e1e7-cd6d-4359-bbbc-f2521ec1a5e6)  
 3.ทำการเปิดหน้า terminal ตามนี้  
-![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/fbb2de2a-0e63-46bb-b0ae-32ffeec95283)  
+![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/2f770b26-f631-45bc-84c1-e6cdca8229ce)  
 4.หลังจากนั้นให้ก้อปโค้ดนี้ไปใส่ในหน้า terminal ที่ละบรรทัด   
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430328/56733fa8-67c2-4451-903a-e7fca4389cbe)    
 5.โดยสามารถเปลื่ยนชื่อจาก my-app เป็นอย่างอื่นตามที่เราต้องการได้  
