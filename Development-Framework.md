@@ -6,7 +6,7 @@
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/b12a28a9-e42e-431e-8cd1-234db5aec4be)  
 2.กดตามนี้  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/9f51964c-fc35-4b93-ad2c-e769c80c56c2) 
-3.เปิดไฟล์ที่ download ขึ้นมาแล้วกด Next
+3.เปิดไฟล์ที่ download ขึ้นมาแล้วกด Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/353c7f5a-cb58-434f-ba6e-7baa22295d3d)  
 4.ติ้ก accept แล้ว Next  
 ![image](https://github.com/Sahirann/Restroom-rover/assets/142430416/8b321aa0-4993-4591-b94a-44f07b0ed255)  
